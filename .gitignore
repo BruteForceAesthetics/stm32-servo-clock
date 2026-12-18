@@ -1,0 +1,14 @@
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.log
+*.bak
+*.axf
+*.hex
+*.mov
+*.MOV
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+* text=auto
+*.jpg binary
+Library/** linguist-vendored
+Start/** linguist-vendored
